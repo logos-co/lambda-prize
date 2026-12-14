@@ -39,7 +39,6 @@ Prizes are graded on a functionality gate **plus** adoption criteria (real third
 | [LP-0026](prizes/LP-0026.md) | Forum App | Large | Open |
 | [LP-0027](prizes/LP-0027.md) | Atomic-Swap Advanced Maker Setup | Large | Draft |
 
-
 ### Earlier prizes
 
 > [!NOTE]
