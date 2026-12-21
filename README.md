@@ -39,7 +39,7 @@ Prizes are graded on a functionality gate **plus** adoption criteria (real third
 | [LP-0026](prizes/LP-0026.md) | Forum App | Large | Open |
 | [LP-0027](prizes/LP-0027.md) | Atomic-Swap Advanced Maker Setup | Large | Open |
 | [LP-0028](prizes/LP-0028.md) | Sustained Atomic-Swap Maker Operation on the Logos Testnet | Small | Open |
-| [LP-0030](prizes/LP-0030.md) | Private Messaging App | Medium | Draft |
+| [LP-0030](prizes/LP-0030.md) | Private Messaging App | Large | Draft |
 
 ### Earlier prizes
 
